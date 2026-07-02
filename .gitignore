@@ -141,3 +141,32 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# ==========================
+# Java / Spring Boot
+# ==========================
+
+*.class
+*.jar
+*.war
+*.ear
+
+target/
+
+# Maven Wrapper JAR
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+
+# VS Code (optional)
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
